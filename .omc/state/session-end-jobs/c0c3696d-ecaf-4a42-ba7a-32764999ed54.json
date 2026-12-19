@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "jobId": "a316ebdb-ef2a-4df8-be92-200f8e39bf43",
+  "sessionId": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+  "scopeKey": "3f65ab5c9b1df251c538dd53df77b02223a39bdca07a1687fa3d2aadea24ecde",
+  "revision": 82,
+  "createdAt": "2026-12-19T00:09:09.960Z",
+  "updatedAt": "2026-12-19T00:09:48.240Z",
+  "producerGraceExpiresAt": "2026-12-19T00:09:39.963Z",
+  "bestEffortDeadlineAt": "2026-12-19T00:10:32.963Z",
+  "producers": {
+    "core": {
+      "state": "sealed",
+      "intentKey": "36728beac54540055cf2998be7d4e35bc0b51b07e3da1cf0909032e4610aea41",
+      "payloadDigest": "36728beac54540055cf2998be7d4e35bc0b51b07e3da1cf0909032e4610aea41",
+      "sealedAt": "2026-12-19T00:09:42.773Z",
+      "sealedBy": "recovery"
+    },
+    "wiki": {
+      "state": "no-op",
+      "sealedAt": "2026-12-19T00:09:09.989Z",
+      "sealedBy": "wiki-producer"
+    }
+  },
+  "actions": {
+    "foreground-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "990142f09717530f2b4d46e169bcd50ac76cc3b806024256df816c58b3765ce1",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "ended_at": "2026-12-19T00:09:41.360Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-19T00:09:40.527Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "fff9c77d-3981-43bb-9f02-11673272d24f",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:42.751Z"
+    },
+    "wiki-capture": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 0,
+      "idempotencyKey": "ee1318ab9e1bce1378553272c0b73aac9b8b8474c1de903a4d08b4f9054356ad",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "completedAt": "2026-12-19T00:09:09.989Z"
+    },
+    "team-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "a078b244f507bac7a234837bcf65efe5a137d434b84ac0412a5cd69629195c4d",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "ended_at": "2026-12-19T00:09:41.360Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-19T00:09:42.856Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "8721a064-49fe-45cf-ae04-b70430ffba09",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:43.688Z"
+    },
+    "python-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "9b3b93bf7a97343dd7b4f7bf851b36b1b525661e5f91415eaf74524aeaab858b",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "ended_at": "2026-12-19T00:09:41.360Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-19T00:09:43.730Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "8add718c-b77b-4855-a5eb-87afd48e9c12",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:44.398Z"
+    },
+    "reply-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "033423f699c16331cf3aec6e7469494d3f11644e29ff3ef0d651156d4bb988d9",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-19T00:09:44.436Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "dad10d86-ccd6-4c8f-8977-ffb648b74d63",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:45.163Z"
+    },
+    "callback": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "faff6b85f8251077b70456b4cb655bd9739e352dbbac4d923fbc2fa97adf44e3",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "ended_at": "2026-12-19T00:09:41.360Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-19T00:09:45.208Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "a180aa00-4e52-44fb-ba51-be3183ffb1e0",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:45.744Z"
+    },
+    "notification": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "3660c49c7205108d27836da8b56870b2170fa6e25ab6dde9cab1c88f3e7d0386",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "ended_at": "2026-12-19T00:09:41.360Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-19T00:09:45.777Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "35f132d0-414d-4eeb-b8bc-93b74c24c61b",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:46.398Z"
+    },
+    "openclaw": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "311181428ca3a8587775ba6eede8a4c80938f13eacb085dfc0a78b118ec837e0",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "ended_at": "2026-12-19T00:09:41.360Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-19T00:09:46.455Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "0e080cb8-b76d-480d-90ef-3043c8e50683",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:47.253Z"
+    },
+    "spawn-next": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "a2c53f984d5685bba2fcf4659a37179e05bc4bcc9397342c259441cebba5446f",
+      "payload": {
+        "transcriptPath": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+        "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+        "reason": "other",
+        "input": {
+          "session_id": "c0c3696d-ecaf-4a42-ba7a-32764999ed54",
+          "transcript_path": "C:\\Users\\USER-2026\\.claude\\projects\\c--Users-USER-2026-Desktop-web-cardapio\\c0c3696d-ecaf-4a42-ba7a-32764999ed54.jsonl",
+          "cwd": "c:\\Users\\USER-2026\\Desktop\\web-cardapio",
+          "scratchpad_dir": "C:\\Users\\USER-2026\\AppData\\Local\\Temp\\claude\\s\\975415572170\\scratchpad",
+          "prompt_id": "2cddb6d4-eca3-419d-bd32-b3e04bc70c74",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-19T00:09:47.308Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "f2653654-e3a0-4ca5-8c87-ec0791e981d5",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-19T00:09:49.976Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-19T00:09:48.161Z"
+    }
+  },
+  "owner": null,
+  "phase": "complete",
+  "recoverableFailure": {
+    "reason": "actions-settled",
+    "releasedAt": "2026-12-19T00:09:48.206Z",
+    "ownerNonce": "756cb026-c854-4c6e-980d-ea038aff9ccd"
+  },
+  "completion": {
+    "completedAt": "2026-12-19T00:09:48.206Z",
+    "terminalDigest": "48a5773ee07c39580e992dce46de66a9d13efc899280f522e1beab39cc0a6148",
+    "terminalRevision": 81
+  }
+}
